@@ -19,7 +19,7 @@ I am a Computer Science student at Dehasen University Bengkulu with a focus on C
 ### 🚀 Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=kali,linux,vscode,html,css,js,mysql,python,cpp,flutter,figma,photoshop,illustrator,premiere,aftereffects" />
+  <img src="https://skillicons.dev/icons?i=kali,linux,vscode,react,html,css,js,php,mysql,python,cpp,flutter,figma,photoshop,illustrator,premiere,aftereffects" />
 </p>
 
 ---
