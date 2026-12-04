@@ -32,13 +32,6 @@ I am a Computer Science student at Dehasen University Bengkulu with a focus on C
 
 ### 📊 GitHub Statistics
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=alfadililhamora&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfadililhamora&layout=compact&theme=tokyonight&hide_border=true" />
-
-</p>
 
 <p align="center">
 
